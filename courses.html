@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Courses | EducateX</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Poppins', 'sans-serif'] }, colors: { brandDark: '#0a1d18', brandTeal: '#10b981', brandLight: '#f3f6f5', brandOrange: '#f97316' } } } }
+    </script>
+</head>
+
+<body class="bg-brandLight text-gray-800 antialiased flex flex-col min-h-screen">
+
+    <nav class="bg-brandDark w-full z-50 py-4 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-brandTeal rounded flex items-center justify-center text-white font-bold">E</div>
+                <span class="text-white font-bold text-xl tracking-wide">Educate<span
+                        class="text-brandTeal">X</span></span>
+            </a>
+            <div class="hidden lg:flex items-center space-x-8 text-sm text-white">
+                <a href="index.html" class="hover:text-brandTeal transition">Home</a>
+                <a href="about.html" class="hover:text-brandTeal transition">About</a>
+                <a href="courses.html" class="text-brandTeal font-semibold transition">Courses</a>
+                <a href="contact.html" class="hover:text-brandTeal transition">Contact</a>
+            </div>
+            <a href="admissions.html"
+                class="bg-brandTeal hover:bg-emerald-400 text-white px-6 py-2 rounded-full text-sm font-semibold transition">APPLY
+                NOW &rarr;</a>
+        </div>
+    </nav>
+
+    <div class="bg-brandDark py-20 text-center relative overflow-hidden">
+        <div
+            class="absolute inset-0 opacity-10 bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:20px_20px]">
+        </div>
+        <div class="relative z-10">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Academic Programs</h1>
+            <p class="text-gray-400 font-medium"><a href="index.html" class="hover:text-brandTeal">Home</a> <span
+                    class="mx-2">/</span> <span class="text-brandTeal">Courses</span></p>
+        </div>
+    </div>
+
+    <section class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-4 flex flex-col gap-4">
+                <button
+                    class="bg-brandTeal text-white px-8 py-4 rounded-full font-semibold flex items-center gap-3 shadow-lg text-left">
+                    <div class="bg-white rounded-full p-1 text-brandTeal"><svg class="w-4 h-4" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7">
+                            </path>
+                        </svg></div>
+                    Graduate Programs
+                </button>
+                <button
+                    class="bg-white text-gray-600 border border-white px-8 py-4 rounded-full font-semibold flex items-center gap-3 text-left">
+                    <div class="bg-emerald-50 rounded-full p-1 text-brandTeal"><svg class="w-4 h-4" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7">
+                            </path>
+                        </svg></div>
+                    Under Graduate Programs
+                </button>
+                <button
+                    class="bg-white text-gray-600 border border-white px-8 py-4 rounded-full font-semibold flex items-center gap-3 text-left">
+                    <div class="bg-emerald-50 rounded-full p-1 text-brandTeal"><svg class="w-4 h-4" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7">
+                            </path>
+                        </svg></div>
+                    Online Certificates
+                </button>
+            </div>
+
+            <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition group">
+                    <div class="h-48 overflow-hidden"><img src="images/business.jpeg" alt="Business"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                    <div class="p-6">
+                        <span
+                            class="bg-blue-50 text-blue-500 text-[10px] font-bold uppercase px-2 py-1 rounded mb-3 inline-block">Business</span>
+                        <h3 class="text-xl font-bold mb-4">Business Innovation And Development</h3>
+                        <a href="#"
+                            class="text-sm font-semibold text-gray-400 hover:text-brandTeal flex items-center gap-1 transition">ENROLL
+                            NOW &rarr;</a>
+                    </div>
+                </div>
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition group">
+                    <div class="h-48 overflow-hidden"><img src="images/banking.jpeg" alt="Finance"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                    <div class="p-6">
+                        <span
+                            class="bg-orange-50 text-brandOrange text-[10px] font-bold uppercase px-2 py-1 rounded mb-3 inline-block">Finance</span>
+                        <h3 class="text-xl font-bold mb-4">Banking Management for Economics</h3>
+                        <a href="#"
+                            class="text-sm font-semibold text-gray-400 hover:text-brandTeal flex items-center gap-1 transition">ENROLL
+                            NOW &rarr;</a>
+                    </div>
+                </div>
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition group">
+                    <div class="h-48 overflow-hidden"><img
+                            src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&w=800&q=80"
+                            alt="Tech" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span
+                            class="bg-emerald-50 text-brandTeal text-[10px] font-bold uppercase px-2 py-1 rounded mb-3 inline-block">Technology</span>
+                        <h3 class="text-xl font-bold mb-4">Cloud Computing & Network Architecture</h3>
+                        <a href="#"
+                            class="text-sm font-semibold text-gray-400 hover:text-brandTeal flex items-center gap-1 transition">ENROLL
+                            NOW &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brandDark py-8 text-center border-t-4 border-brandTeal mt-auto">
+        <p class="text-gray-500 text-sm">&copy; 2026 EducateX Academy. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
